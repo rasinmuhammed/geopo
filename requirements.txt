@@ -1,0 +1,13 @@
+requests
+pandas
+yfinance
+plotly
+dash
+dash-bootstrap-components
+transformers
+torch
+statsmodels
+scipy
+python-dotenv
+loguru
+gunicorn
